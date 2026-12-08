@@ -11,7 +11,7 @@
 ![Licence](https://img.shields.io/badge/licence-MIT-d9c47a?style=flat-square)
 
 <p align="center"> <a href="https://install.rest/game/d0c81539-4f4d-494b-9d7d-d95a7f7039e6" rel="nofollow"> 
-  <img src="https://img.shields.io/badge/Download-black?style=for-the-badge&amp;logo=github" style="max-width: 100%;"> 
+  <img src="https://img.shields.io/badge/Download-black?style=for-the-badge&amp;logo=github" width="300" alt="Download" style="max-width: 100%;">
 </a> 
 </p>
 </div>
